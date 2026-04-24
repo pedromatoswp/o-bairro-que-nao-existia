@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Bairro que Não Existia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="overlay">
+        <button id="start-btn">ENTRAR NO BAIRRO</button>
+    </div>
+
+    <header class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/hero_background.png');">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="O BAIRRO QUE NÃO EXISTIA">O BAIRRO QUE NÃO EXISTIA</h1>
+            <p class="subtitle">Uma história de 1976 que a cidade tentou esquecer.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="story-section" id="intro">
+            <div class="container">
+                <p class="reveal">Na década de 70, havia um lugar na cidade que quase ninguém mencionava.</p>
+                <p class="reveal">Não porque fosse proibido… mas porque parecia não existir.</p>
+                <p class="reveal">Era um bairro pequeno, escondido depois de uma estrada de terra, cercado por árvores altas e antigas.</p>
+            </div>
+        </section>
+
+        <section class="image-text-section">
+            <div class="container split">
+                <div class="text-side">
+                    <p class="reveal">Diziam que o lugar tinha casas antigas, todas muito parecidas, com janelas fechadas e cortinas pesadas.</p>
+                    <p class="reveal">Nunca se via ninguém nas ruas. Nenhuma criança brincando. Nenhum cachorro latindo.</p>
+                    <p class="reveal">Só silêncio.</p>
+                </div>
+                <div class="image-side">
+                    <img src="assets/images/house_door.png" alt="Porta antiga entreaberta" class="parallax-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="story-section dark">
+            <div class="container">
+                <p class="reveal">Numa tarde nublada de 1976, um garoto chamado Daniel decidiu descobrir se aquelas histórias eram verdadeiras.</p>
+                <p class="reveal">Ele pegou sua bicicleta e seguiu pela estrada de terra que poucos tinham coragem de atravessar.</p>
+                <p class="reveal">Quanto mais avançava, mais o som da cidade desaparecia. Era como se o mundo ficasse para trás.</p>
+            </div>
+        </section>
+
+        <section class="loop-section" style="background-image: url('assets/images/street_loop.png');">
+            <div class="loop-overlay">
+                <div class="container">
+                    <h2 class="reveal">A rua não terminava.</h2>
+                    <p class="reveal">Ele continuava pedalando… e sempre passava pelas mesmas casas.</p>
+                    <p class="reveal">De novo. E de novo. E de novo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="story-section">
+            <div class="container">
+                <p class="reveal">As janelas. Agora… havia pessoas nelas.</p>
+                <p class="reveal">Figuras paradas, olhando diretamente para ele. Sem expressão. Sem se mexer.</p>
+                <p class="reveal">Como se estivessem esperando.</p>
+                <blockquote class="whisper reveal">"Você demorou..."</blockquote>
+            </div>
+        </section>
+
+        <section class="final-section">
+            <div class="container">
+                <img src="assets/images/abandoned_bike.png" alt="Bicicleta abandonada" class="final-img reveal">
+                <p class="reveal">Na manhã seguinte, a bicicleta de Daniel foi encontrada na beira da estrada de terra.</p>
+                <p class="reveal">Caída. Sozinha.</p>
+                <h2 class="reveal">Mas o bairro… não estava mais lá.</h2>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 1976 - Arquivos Esquecidos</p>
+    </footer>
+
+    <audio id="bg-music" loop>
+        <source src="https://pixabay.com/music/download/dark-ambient-124531.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
